@@ -12,6 +12,7 @@ exports.create = (req, res) => {
         return;
     }
 
+    
     const estudiante = {
         nombre: req.body.nombre,
         carnet: req.body.carnet,

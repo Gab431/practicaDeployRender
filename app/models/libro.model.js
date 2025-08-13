@@ -25,3 +25,4 @@ module.exports = (sequelize, Sequelize) => {
     });
     return Libro;
 };
+

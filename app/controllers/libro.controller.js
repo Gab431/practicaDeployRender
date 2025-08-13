@@ -12,6 +12,7 @@ exports.create = (req, res) => {
         return;
     }
 
+    
     const libro = {
         titulo: req.body.titulo,
         autor: req.body.autor,

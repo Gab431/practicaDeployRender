@@ -25,6 +25,7 @@ const sequelize = new Sequelize(dbConfig.DB, dbConfig.USER, dbConfig.PASSWORD, {
   }
 });
 
+
 // creamos un objeto db
 const db = {};
 

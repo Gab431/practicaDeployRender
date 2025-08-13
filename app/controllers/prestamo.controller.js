@@ -47,6 +47,7 @@ exports.findAll = (req, res) => {
 };
 
 
+
 // Obtener un solo préstamo por ID
 exports.findOne = (req, res) => {
     const id = req.params.id;
